@@ -1,15 +1,17 @@
 """SA-1, second test: a group that lost its reference, and a group that holds a wrong meaning.
 
   python3 loss.py check               old results are the same, and known answers
-  python3 loss.py run OUT.csv         the run that the rules describe
+  python3 loss.py run OUT.csv         the run that the rules describe (temperature 3)
+  python3 loss.py calm OUT.csv        the repeat at temperature 2, without the conditions with 2 references
   python3 loss.py table OUT.csv       the numbers that the rules use
 """
 import csv, gzip, os, sys
 from collections import defaultdict
-from multiprocessing import Pool
+from multiprocessing import get_context
 import numpy as np
 import anchors as A
 
+HEAT = 3.0
 LINKS = [0, .05, .1, .2, .3, .5, 1]
 HEAD = "part,network,B,each,affected,where,link,seed,right,inverse,inside_right,inside_failed,inside_others,between_right,between_failed,others_right".split(",")
 
@@ -44,7 +46,7 @@ def one(job):
     ga, gb, rows = a // A.SIZE, b // A.SIZE, []
     for k, strength in enumerate(LINKS):
         w = np.where(out, strength, 1.0)
-        mean, link = A.simulate(A.N, a, b, w, pins, B, 3.0, 2000, A.RECORD, A.hash_seed(job, k), np.repeat(start, A.SIZE))
+        mean, link = A.simulate(A.N, a, b, w, pins, B, HEAT, 2000, A.RECORD, A.hash_seed(job, k), np.repeat(start, A.SIZE))
         m = np.array([mean[g * A.SIZE:(g + 1) * A.SIZE][free[g * A.SIZE:(g + 1) * A.SIZE]].mean() for g in range(A.GROUPS)])
         right, bad = m >= .5, m < .5
         inside = np.array([link[~out & (ga == g)].mean() for g in range(A.GROUPS)])
@@ -98,7 +100,9 @@ if __name__ == "__main__":
     elif sys.argv[1] == "table": table(sys.argv[2])
     else:
         A.lib()
-        jobs = [(c, s) for c in conditions() for s in range(A.RUNS)]
-        with Pool() as pool, open(sys.argv[2], "w", newline="") as f:
+        calm = sys.argv[1] == "calm"
+        HEAT = 2.0 if calm else 3.0            # the workers are forked after this line
+        jobs = [(c, s) for c in conditions() if not (calm and c[3] == 2) for s in range(A.RUNS)]
+        with get_context("fork").Pool() as pool, open(sys.argv[2], "w", newline="") as f:
             out = csv.writer(f); out.writerow(HEAD)
             for rows in pool.imap(one, jobs, chunksize=8): out.writerows(rows)

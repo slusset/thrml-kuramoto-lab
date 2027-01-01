@@ -1,0 +1,9 @@
+T 2.0 sweeps 200 still right % 100.0 inverse % 0.0
+T 2.0 sweeps 2000 still right % 100.0 inverse % 0.0
+T 2.0 sweeps 10000 still right % 100.0 inverse % 0.0
+T 2.5 sweeps 200 still right % 99.875 inverse % 0.125
+T 2.5 sweeps 2000 still right % 97.375 inverse % 2.625
+T 2.5 sweeps 10000 still right % 86.25 inverse % 13.5
+T 3.0 sweeps 200 still right % 89.875 inverse % 7.5
+T 3.0 sweeps 2000 still right % 61.0 inverse % 36.375
+T 3.0 sweeps 10000 still right % 48.5 inverse % 49.125
