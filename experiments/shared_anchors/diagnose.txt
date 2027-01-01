@@ -1,0 +1,14 @@
+balance all right % 49.6125 inverse % 48.6875 z 0.83 variance ratio 1.02
+balance ring right % 48.375 inverse % 49.725 z -1.22 variance ratio 1.06
+all 0.2 2000 | right 143 all inverse 0 mixed 57 | satisfaction right/inverse/mixed 0.9322 None 0.8755 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+all 0.2 20000 | right 158 all inverse 0 mixed 42 | satisfaction right/inverse/mixed 0.9323 None 0.886 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+all 0.5 2000 | right 137 all inverse 0 mixed 63 | satisfaction right/inverse/mixed 0.9583 None 0.8617 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+all 0.5 20000 | right 139 all inverse 0 mixed 61 | satisfaction right/inverse/mixed 0.9585 None 0.862 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+all 1.0 2000 | right 153 all inverse 44 mixed 3 | satisfaction right/inverse/mixed 0.9802 0.8907 0.878 | AUC right over inverse: all links 1.0 without the reference's links 1.0 | right over mixed 1.0
+all 1.0 20000 | right 136 all inverse 63 mixed 1 | satisfaction right/inverse/mixed 0.9796 0.8925 0.8754 | AUC right over inverse: all links 1.0 without the reference's links 1.0 | right over mixed 1.0
+ring 0.2 2000 | right 78 all inverse 0 mixed 122 | satisfaction right/inverse/mixed 0.9315 None 0.8883 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+ring 0.2 20000 | right 181 all inverse 0 mixed 19 | satisfaction right/inverse/mixed 0.9324 None 0.8927 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+ring 0.5 2000 | right 113 all inverse 0 mixed 87 | satisfaction right/inverse/mixed 0.9575 None 0.865 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+ring 0.5 20000 | right 192 all inverse 0 mixed 8 | satisfaction right/inverse/mixed 0.9581 None 0.8623 | AUC right over inverse: all links nan without the reference's links nan | right over mixed 1.0
+ring 1.0 2000 | right 115 all inverse 18 mixed 67 | satisfaction right/inverse/mixed 0.9795 0.8918 0.829 | AUC right over inverse: all links 1.0 without the reference's links 1.0 | right over mixed 1.0
+ring 1.0 20000 | right 182 all inverse 17 mixed 1 | satisfaction right/inverse/mixed 0.9799 0.8947 0.8199 | AUC right over inverse: all links 1.0 without the reference's links 1.0 | right over mixed 1.0
