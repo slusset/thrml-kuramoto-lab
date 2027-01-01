@@ -1,0 +1,247 @@
+change all 1.0 1 1 others | affected right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | from None | others right % 3.0 1.2 0.4 0.1 0.0 0.0 0.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.816 | between: failed 0.839 right -
+      link 0.05 failed 200 | inside: failed 0.990 right - others 0.815 | between: failed 0.873 right -
+      link 0.1 failed 200 | inside: failed 0.991 right - others 0.816 | between: failed 0.893 right -
+      link 0.2 failed 200 | inside: failed 0.993 right - others 0.818 | between: failed 0.902 right -
+      link 0.3 failed 200 | inside: failed 0.993 right - others 0.821 | between: failed 0.905 right -
+      link 0.5 failed 200 | inside: failed 0.995 right - others 0.825 | between: failed 0.909 right -
+      link 1 failed 200 | inside: failed 0.998 right - others 0.829 | between: failed 0.914 right -
+change all 1.0 1 4 others | affected right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | from None | others right % 4.1 1.1 0.1 0.0 0.0 0.0 0.0
+      link 0 failed 800 | inside: failed 0.989 right - others 0.818 | between: failed 0.818 right -
+      link 0.05 failed 800 | inside: failed 0.990 right - others 0.815 | between: failed 0.876 right -
+      link 0.1 failed 800 | inside: failed 0.991 right - others 0.815 | between: failed 0.898 right -
+      link 0.2 failed 800 | inside: failed 0.993 right - others 0.819 | between: failed 0.904 right -
+      link 0.3 failed 800 | inside: failed 0.994 right - others 0.822 | between: failed 0.907 right -
+      link 0.5 failed 800 | inside: failed 0.996 right - others 0.825 | between: failed 0.910 right -
+      link 1 failed 800 | inside: failed 0.998 right - others 0.830 | between: failed 0.915 right -
+change all 1.0 1 8 own | affected right % 3.1 1.0 0.4 0.1 0.0 0.0 0.0 | from None | others right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+      link 0 failed 1551 | inside: failed 0.811 right 0.987 others - | between: failed -0.886 right -0.886
+      link 0.05 failed 1584 | inside: failed 0.813 right 0.989 others - | between: failed -0.882 right -0.882
+      link 0.1 failed 1594 | inside: failed 0.815 right 0.989 others - | between: failed -0.846 right -0.846
+      link 0.2 failed 1599 | inside: failed 0.819 right 0.990 others - | between: failed -0.899 right -0.899
+      link 0.3 failed 1600 | inside: failed 0.821 right - others - | between: failed - right -
+      link 0.5 failed 1600 | inside: failed 0.825 right - others - | between: failed - right -
+      link 1 failed 1600 | inside: failed 0.829 right - others - | between: failed - right -
+change all 1.0 4 1 others | affected right % 0.0 0.0 0.0 2.0 9.5 78.0 89.5 | from None | others right % 100.0 100.0 100.0 100.0 100.0 100.0 89.6
+      link 0 failed 200 | inside: failed 0.989 right - others 0.991 | between: failed -0.990 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.992 | between: failed -0.989 right -
+      link 0.1 failed 200 | inside: failed 0.987 right - others 0.992 | between: failed -0.989 right -
+      link 0.2 failed 196 | inside: failed 0.983 right 0.995 others 0.993 | between: failed -0.986 right 0.995
+      link 0.3 failed 181 | inside: failed 0.979 right 0.993 others 0.994 | between: failed -0.984 right 0.981
+      link 0.5 failed 44 | inside: failed 0.961 right 0.996 others 0.996 | between: failed -0.898 right 0.996
+      link 1 failed 21 | inside: failed 0.990 right 0.999 others 0.939 | between: failed 0.576 right 0.999
+change all 1.0 4 4 others | affected right % 0.0 0.0 0.0 0.1 0.0 0.6 0.0 | from None | others right % 100.0 100.0 100.0 100.0 100.0 99.2 0.2
+      link 0 failed 800 | inside: failed 0.989 right - others 0.991 | between: failed -0.990 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.991 | between: failed -0.989 right -
+      link 0.1 failed 800 | inside: failed 0.989 right - others 0.991 | between: failed -0.989 right -
+      link 0.2 failed 799 | inside: failed 0.988 right 0.988 others 0.990 | between: failed -0.987 right 0.414
+      link 0.3 failed 800 | inside: failed 0.986 right - others 0.989 | between: failed -0.983 right -
+      link 0.5 failed 795 | inside: failed 0.984 right 0.991 others 0.983 | between: failed -0.968 right 0.320
+      link 1 failed 800 | inside: failed 0.996 right - others 0.409 | between: failed 0.630 right -
+change all 1.0 4 8 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 99.5 | from 0 | others right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+change all 6.0 1 1 others | affected right % 0.5 0.0 0.5 5.0 33.5 98.0 100.0 | from 0.5 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 199 | inside: failed 0.989 right 0.993 others 0.992 | between: failed -0.991 right 0.992
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.993 | between: failed -0.990 right -
+      link 0.1 failed 199 | inside: failed 0.986 right 0.995 others 0.994 | between: failed -0.989 right 0.995
+      link 0.2 failed 190 | inside: failed 0.980 right 0.994 others 0.995 | between: failed -0.982 right 0.994
+      link 0.3 failed 133 | inside: failed 0.970 right 0.993 others 0.996 | between: failed -0.980 right 0.992
+change all 6.0 1 4 others | affected right % 0.0 0.0 0.1 0.1 0.8 12.1 98.0 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 99.0
+      link 0 failed 800 | inside: failed 0.989 right - others 0.993 | between: failed -0.991 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.992 | between: failed -0.990 right -
+      link 0.1 failed 799 | inside: failed 0.988 right 0.998 others 0.992 | between: failed -0.989 right 0.335
+      link 0.2 failed 799 | inside: failed 0.987 right 0.987 others 0.992 | between: failed -0.987 right 0.333
+      link 0.3 failed 794 | inside: failed 0.984 right 0.992 others 0.991 | between: failed -0.984 right 0.224
+      link 0.5 failed 703 | inside: failed 0.970 right 0.989 others 0.991 | between: failed -0.966 right 0.378
+change all 6.0 1 8 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+change all 6.0 4 1 others | affected right % 0.0 0.0 2.0 36.5 96.5 100.0 100.0 | from 0.3 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.990 right - others 0.998 | between: failed -0.993 right -
+      link 0.05 failed 200 | inside: failed 0.986 right - others 0.998 | between: failed -0.992 right -
+      link 0.1 failed 196 | inside: failed 0.984 right 0.994 others 0.998 | between: failed -0.990 right 0.996
+      link 0.2 failed 127 | inside: failed 0.972 right 0.994 others 0.999 | between: failed -0.984 right 0.993
+change all 6.0 4 4 others | affected right % 0.0 0.0 0.0 0.8 17.2 98.2 100.0 | from 0.5 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 800 | inside: failed 0.989 right - others 0.998 | between: failed -0.993 right -
+      link 0.05 failed 800 | inside: failed 0.988 right - others 0.998 | between: failed -0.992 right -
+      link 0.1 failed 800 | inside: failed 0.987 right - others 0.998 | between: failed -0.991 right -
+      link 0.2 failed 794 | inside: failed 0.982 right 0.991 others 0.998 | between: failed -0.987 right 0.184
+      link 0.3 failed 662 | inside: failed 0.971 right 0.992 others 0.998 | between: failed -0.969 right 0.347
+change all 6.0 4 8 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+change ring 6.0 1 1 others | affected right % 0.0 0.5 0.0 4.0 32.0 100.0 100.0 | from 0.5 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.992 | between: failed -0.991 right -
+      link 0.05 failed 199 | inside: failed 0.988 right 0.988 others 0.993 | between: failed -0.990 right 0.990
+      link 0.1 failed 200 | inside: failed 0.985 right - others 0.994 | between: failed -0.989 right -
+      link 0.2 failed 192 | inside: failed 0.980 right 0.993 others 0.995 | between: failed -0.986 right 0.994
+      link 0.3 failed 136 | inside: failed 0.969 right 0.994 others 0.996 | between: failed -0.952 right 0.990
+change ring 6.0 1 4 others | affected right % 0.0 0.0 0.1 1.0 9.4 30.9 29.5 | from None | others right % 100.0 100.0 100.0 100.0 100.0 99.4 93.6
+      link 0 failed 800 | inside: failed 0.989 right - others 0.993 | between: failed -0.991 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.993 | between: failed -0.990 right -
+      link 0.1 failed 799 | inside: failed 0.988 right 1.000 others 0.992 | between: failed -0.989 right 0.998
+      link 0.2 failed 792 | inside: failed 0.986 right 0.993 others 0.992 | between: failed -0.987 right 0.993
+      link 0.3 failed 725 | inside: failed 0.984 right 0.994 others 0.992 | between: failed -0.977 right 0.994
+      link 0.5 failed 553 | inside: failed 0.985 right 0.996 others 0.991 | between: failed -0.968 right 0.996
+      link 1 failed 564 | inside: failed 0.941 right 0.999 others 0.966 | between: failed -0.814 right 0.995
+change ring 6.0 1 8 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+change ring 6.0 4 1 others | affected right % 0.0 0.0 0.5 34.5 100.0 100.0 100.0 | from 0.3 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.998 | between: failed -0.993 right -
+      link 0.05 failed 200 | inside: failed 0.986 right - others 0.998 | between: failed -0.992 right -
+      link 0.1 failed 199 | inside: failed 0.984 right 0.990 others 0.998 | between: failed -0.990 right 0.995
+      link 0.2 failed 131 | inside: failed 0.970 right 0.994 others 0.999 | between: failed -0.970 right 0.993
+change ring 6.0 4 4 others | affected right % 0.1 0.0 0.2 12.4 32.2 44.4 96.2 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 799 | inside: failed 0.989 right 0.968 others 0.998 | between: failed -0.992 right 0.002
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.998 | between: failed -0.993 right -
+      link 0.1 failed 798 | inside: failed 0.987 right 0.994 others 0.998 | between: failed -0.991 right 0.996
+      link 0.2 failed 701 | inside: failed 0.983 right 0.994 others 0.998 | between: failed -0.985 right 0.985
+      link 0.3 failed 542 | inside: failed 0.984 right 0.996 others 0.998 | between: failed -0.988 right 0.978
+      link 0.5 failed 445 | inside: failed 0.969 right 0.997 others 0.999 | between: failed -0.976 right 0.925
+      link 1 failed 30 | inside: failed 0.989 right 0.998 others 1.000 | between: failed -0.990 right 0.925
+change ring 6.0 4 8 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+silent all 1.0 1 4 others | affected right % 99.9 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+silent all 6.0 1 4 others | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+silent ring 6.0 1 4 others | affected right % 99.9 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong all 1.0 0 1 none | affected right % 0.0 0.0 0.0 1.0 7.5 84.5 100.0 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.990 right - others 0.989 | between: failed -0.989 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.990 | between: failed -0.988 right -
+      link 0.1 failed 200 | inside: failed 0.986 right - others 0.991 | between: failed -0.987 right -
+      link 0.2 failed 198 | inside: failed 0.983 right 0.991 others 0.992 | between: failed -0.986 right 0.990
+      link 0.3 failed 185 | inside: failed 0.979 right 0.995 others 0.993 | between: failed -0.983 right 0.995
+      link 0.5 failed 31 | inside: failed 0.965 right 0.996 others 0.996 | between: failed -0.878 right 0.994
+wrong all 1.0 0 4 none | affected right % 0.1 0.0 0.0 0.1 0.0 0.0 36.5 | from None | others right % 100.0 99.9 100.0 100.0 100.0 99.5 50.5
+      link 0 failed 799 | inside: failed 0.989 right 0.990 others 0.990 | between: failed -0.989 right 0.497
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.989 | between: failed -0.985 right -
+      link 0.1 failed 800 | inside: failed 0.989 right - others 0.989 | between: failed -0.988 right -
+      link 0.2 failed 799 | inside: failed 0.988 right 0.984 others 0.988 | between: failed -0.986 right 0.167
+      link 0.3 failed 800 | inside: failed 0.987 right - others 0.987 | between: failed -0.984 right -
+      link 0.5 failed 800 | inside: failed 0.984 right - others 0.984 | between: failed -0.967 right -
+      link 1 failed 508 | inside: failed 0.992 right 0.998 others 0.994 | between: failed 0.557 right 0.974
+wrong all 1.0 1 1 others | affected right % 0.0 0.0 0.0 1.0 8.0 78.5 100.0 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.990 | between: failed -0.989 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.991 | between: failed -0.988 right -
+      link 0.1 failed 200 | inside: failed 0.986 right - others 0.991 | between: failed -0.988 right -
+      link 0.2 failed 198 | inside: failed 0.983 right 0.991 others 0.992 | between: failed -0.986 right 0.992
+      link 0.3 failed 184 | inside: failed 0.979 right 0.995 others 0.993 | between: failed -0.983 right 0.993
+      link 0.5 failed 43 | inside: failed 0.963 right 0.996 others 0.996 | between: failed -0.960 right 0.996
+wrong all 1.0 1 1 own | affected right % 2.5 9.5 19.0 69.0 98.0 100.0 100.0 | from 0.3 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 195 | inside: failed 0.811 right 0.990 others 0.990 | between: failed -0.896 right 0.989
+      link 0.05 failed 181 | inside: failed 0.808 right 0.990 others 0.991 | between: failed -0.886 right 0.990
+      link 0.1 failed 162 | inside: failed 0.804 right 0.991 others 0.991 | between: failed -0.891 right 0.992
+      link 0.2 failed 62 | inside: failed 0.800 right 0.993 others 0.993 | between: failed -0.821 right 0.992
+wrong all 1.0 1 4 others | affected right % 0.0 0.0 0.1 0.1 0.0 0.5 47.2 | from None | others right % 100.0 100.0 100.0 99.9 100.0 99.9 65.5
+      link 0 failed 800 | inside: failed 0.989 right - others 0.990 | between: failed -0.989 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.990 | between: failed -0.989 right -
+      link 0.1 failed 799 | inside: failed 0.989 right 0.992 others 0.989 | between: failed -0.988 right 0.127
+      link 0.2 failed 799 | inside: failed 0.988 right 0.986 others 0.988 | between: failed -0.984 right 0.373
+      link 0.3 failed 800 | inside: failed 0.987 right - others 0.988 | between: failed -0.984 right -
+      link 0.5 failed 796 | inside: failed 0.984 right 0.978 others 0.985 | between: failed -0.975 right 0.358
+      link 1 failed 422 | inside: failed 0.987 right 0.998 others 0.935 | between: failed 0.259 right 0.962
+wrong all 1.0 1 4 own | affected right % 2.5 3.4 4.2 8.1 21.9 79.2 98.5 | from 1 | others right % 100.0 100.0 100.0 99.9 99.9 100.0 98.5
+      link 0 failed 780 | inside: failed 0.811 right 0.989 others 0.990 | between: failed -0.896 right 0.149
+      link 0.05 failed 773 | inside: failed 0.809 right 0.991 others 0.989 | between: failed -0.895 right 0.267
+      link 0.1 failed 766 | inside: failed 0.808 right 0.986 others 0.990 | between: failed -0.892 right 0.235
+      link 0.2 failed 735 | inside: failed 0.806 right 0.990 others 0.989 | between: failed -0.883 right 0.265
+      link 0.3 failed 625 | inside: failed 0.803 right 0.992 others 0.990 | between: failed -0.863 right 0.497
+      link 0.5 failed 166 | inside: failed 0.800 right 0.995 others 0.994 | between: failed -0.784 right 0.916
+wrong all 1.0 4 1 others | affected right % 0.0 0.0 0.0 1.5 9.5 83.0 100.0 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.990 right - others 0.991 | between: failed -0.990 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.992 | between: failed -0.989 right -
+      link 0.1 failed 200 | inside: failed 0.987 right - others 0.992 | between: failed -0.989 right -
+      link 0.2 failed 197 | inside: failed 0.983 right 0.991 others 0.993 | between: failed -0.985 right 0.992
+      link 0.3 failed 181 | inside: failed 0.978 right 0.995 others 0.994 | between: failed -0.984 right 0.995
+      link 0.5 failed 34 | inside: failed 0.961 right 0.996 others 0.997 | between: failed -0.849 right 0.996
+wrong all 1.0 4 1 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong all 1.0 4 4 others | affected right % 0.0 0.0 0.0 0.0 0.1 0.6 70.2 | from None | others right % 100.0 100.0 100.0 100.0 100.0 100.0 99.8
+      link 0 failed 800 | inside: failed 0.989 right - others 0.991 | between: failed -0.990 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.991 | between: failed -0.989 right -
+      link 0.1 failed 800 | inside: failed 0.989 right - others 0.991 | between: failed -0.989 right -
+      link 0.2 failed 800 | inside: failed 0.988 right - others 0.990 | between: failed -0.987 right -
+      link 0.3 failed 799 | inside: failed 0.987 right 0.995 others 0.989 | between: failed -0.985 right 0.379
+      link 0.5 failed 795 | inside: failed 0.984 right 0.992 others 0.987 | between: failed -0.979 right 0.369
+      link 1 failed 238 | inside: failed 0.963 right 0.998 others 0.991 | between: failed -0.887 right 0.979
+wrong all 1.0 4 4 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong all 6.0 0 1 none | affected right % 0.0 0.0 0.0 1.0 9.0 82.0 100.0 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.990 right - others 0.989 | between: failed -0.989 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.990 | between: failed -0.988 right -
+      link 0.1 failed 200 | inside: failed 0.987 right - others 0.991 | between: failed -0.988 right -
+      link 0.2 failed 198 | inside: failed 0.983 right 0.992 others 0.992 | between: failed -0.985 right 0.992
+      link 0.3 failed 182 | inside: failed 0.978 right 0.993 others 0.993 | between: failed -0.976 right 0.994
+      link 0.5 failed 36 | inside: failed 0.965 right 0.996 others 0.996 | between: failed -0.909 right 0.993
+wrong all 6.0 0 4 none | affected right % 0.0 0.0 0.0 0.0 0.2 1.4 42.6 | from None | others right % 100.0 100.0 100.0 99.9 99.9 99.1 56.0
+      link 0 failed 800 | inside: failed 0.990 right - others 0.989 | between: failed -0.989 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.989 | between: failed -0.988 right -
+      link 0.1 failed 800 | inside: failed 0.989 right - others 0.989 | between: failed -0.988 right -
+      link 0.2 failed 800 | inside: failed 0.988 right - others 0.988 | between: failed -0.983 right -
+      link 0.3 failed 798 | inside: failed 0.987 right 0.992 others 0.987 | between: failed -0.981 right 0.211
+      link 0.5 failed 789 | inside: failed 0.984 right 0.993 others 0.984 | between: failed -0.960 right 0.300
+      link 1 failed 459 | inside: failed 0.991 right 0.998 others 0.995 | between: failed 0.550 right 0.991
+wrong all 6.0 1 1 others | affected right % 0.0 0.0 0.5 5.0 38.5 98.0 100.0 | from 0.5 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.990 right - others 0.992 | between: failed -0.991 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.993 | between: failed -0.990 right -
+      link 0.1 failed 199 | inside: failed 0.986 right 0.987 others 0.994 | between: failed -0.989 right 0.990
+      link 0.2 failed 190 | inside: failed 0.980 right 0.991 others 0.995 | between: failed -0.986 right 0.993
+      link 0.3 failed 123 | inside: failed 0.971 right 0.994 others 0.996 | between: failed -0.981 right 0.995
+wrong all 6.0 1 1 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong all 6.0 1 4 others | affected right % 0.0 0.0 0.0 0.2 1.1 12.4 99.5 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 800 | inside: failed 0.989 right - others 0.993 | between: failed -0.991 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.992 | between: failed -0.990 right -
+      link 0.1 failed 800 | inside: failed 0.988 right - others 0.992 | between: failed -0.989 right -
+      link 0.2 failed 798 | inside: failed 0.987 right 0.994 others 0.992 | between: failed -0.987 right 0.188
+      link 0.3 failed 791 | inside: failed 0.984 right 0.990 others 0.991 | between: failed -0.984 right 0.220
+      link 0.5 failed 701 | inside: failed 0.970 right 0.990 others 0.991 | between: failed -0.964 right 0.381
+wrong all 6.0 1 4 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong all 6.0 4 1 others | affected right % 0.0 0.0 1.0 37.5 97.0 100.0 100.0 | from 0.3 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.998 | between: failed -0.993 right -
+      link 0.05 failed 200 | inside: failed 0.987 right - others 0.998 | between: failed -0.992 right -
+      link 0.1 failed 198 | inside: failed 0.984 right 0.992 others 0.998 | between: failed -0.990 right 0.996
+      link 0.2 failed 125 | inside: failed 0.971 right 0.994 others 0.999 | between: failed -0.983 right 0.991
+wrong all 6.0 4 1 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong all 6.0 4 4 others | affected right % 0.0 0.0 0.0 1.8 16.9 98.2 100.0 | from 0.5 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 800 | inside: failed 0.990 right - others 0.998 | between: failed -0.993 right -
+      link 0.05 failed 800 | inside: failed 0.988 right - others 0.998 | between: failed -0.992 right -
+      link 0.1 failed 800 | inside: failed 0.987 right - others 0.998 | between: failed -0.991 right -
+      link 0.2 failed 786 | inside: failed 0.982 right 0.991 others 0.998 | between: failed -0.987 right 0.206
+      link 0.3 failed 665 | inside: failed 0.971 right 0.992 others 0.998 | between: failed -0.972 right 0.309
+wrong all 6.0 4 4 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong ring 6.0 0 1 none | affected right % 0.0 0.0 0.0 0.5 7.5 77.5 100.0 | from 1 | others right % 100.0 99.9 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.989 | between: failed -0.989 right -
+      link 0.05 failed 200 | inside: failed 0.988 right - others 0.990 | between: failed -0.988 right -
+      link 0.1 failed 200 | inside: failed 0.987 right - others 0.991 | between: failed -0.988 right -
+      link 0.2 failed 199 | inside: failed 0.983 right 0.998 others 0.992 | between: failed -0.986 right 0.995
+      link 0.3 failed 185 | inside: failed 0.979 right 0.995 others 0.993 | between: failed -0.983 right 0.995
+      link 0.5 failed 45 | inside: failed 0.962 right 0.996 others 0.996 | between: failed -0.894 right 0.996
+wrong ring 6.0 0 4 none | affected right % 0.1 0.1 0.0 0.6 2.2 17.2 16.8 | from None | others right % 100.0 99.9 100.0 99.1 97.8 84.9 82.5
+      link 0 failed 799 | inside: failed 0.989 right 0.991 others 0.989 | between: failed -0.989 right 0.000
+      link 0.05 failed 799 | inside: failed 0.989 right 0.985 others 0.989 | between: failed -0.985 right -0.000
+      link 0.1 failed 800 | inside: failed 0.989 right - others 0.989 | between: failed -0.988 right -
+      link 0.2 failed 795 | inside: failed 0.988 right 0.993 others 0.988 | between: failed -0.958 right 0.993
+      link 0.3 failed 782 | inside: failed 0.987 right 0.994 others 0.987 | between: failed -0.912 right 0.994
+      link 0.5 failed 662 | inside: failed 0.991 right 0.996 others 0.992 | between: failed -0.468 right 0.994
+      link 1 failed 666 | inside: failed 0.992 right 0.998 others 0.994 | between: failed -0.408 right 0.973
+wrong ring 6.0 1 1 others | affected right % 0.0 0.5 0.5 2.0 36.5 100.0 100.0 | from 0.5 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.993 | between: failed -0.991 right -
+      link 0.05 failed 199 | inside: failed 0.987 right 0.992 others 0.993 | between: failed -0.990 right 0.989
+      link 0.1 failed 199 | inside: failed 0.986 right 0.995 others 0.994 | between: failed -0.989 right 0.995
+      link 0.2 failed 196 | inside: failed 0.980 right 0.992 others 0.995 | between: failed -0.986 right 0.994
+      link 0.3 failed 127 | inside: failed 0.970 right 0.994 others 0.996 | between: failed -0.972 right 0.989
+wrong ring 6.0 1 1 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong ring 6.0 1 4 others | affected right % 0.0 0.0 0.1 0.8 10.4 31.9 33.4 | from None | others right % 100.0 100.0 100.0 100.0 100.0 100.0 97.0
+      link 0 failed 800 | inside: failed 0.989 right - others 0.993 | between: failed -0.991 right -
+      link 0.05 failed 800 | inside: failed 0.989 right - others 0.993 | between: failed -0.990 right -
+      link 0.1 failed 799 | inside: failed 0.988 right 0.990 others 0.992 | between: failed -0.990 right 0.991
+      link 0.2 failed 794 | inside: failed 0.986 right 0.994 others 0.992 | between: failed -0.987 right 0.995
+      link 0.3 failed 717 | inside: failed 0.984 right 0.995 others 0.992 | between: failed -0.985 right 0.994
+      link 0.5 failed 545 | inside: failed 0.986 right 0.996 others 0.994 | between: failed -0.987 right 0.989
+      link 1 failed 533 | inside: failed 0.945 right 0.999 others 0.983 | between: failed -0.851 right 0.986
+wrong ring 6.0 1 4 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong ring 6.0 4 1 others | affected right % 0.0 0.0 2.5 35.5 100.0 100.0 100.0 | from 0.3 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 200 | inside: failed 0.989 right - others 0.998 | between: failed -0.993 right -
+      link 0.05 failed 200 | inside: failed 0.986 right - others 0.998 | between: failed -0.992 right -
+      link 0.1 failed 195 | inside: failed 0.983 right 0.993 others 0.998 | between: failed -0.990 right 0.996
+      link 0.2 failed 129 | inside: failed 0.968 right 0.994 others 0.999 | between: failed -0.965 right 0.996
+wrong ring 6.0 4 1 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+wrong ring 6.0 4 4 others | affected right % 0.0 0.0 0.4 11.2 32.9 44.6 96.2 | from 1 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0
+      link 0 failed 800 | inside: failed 0.990 right - others 0.998 | between: failed -0.994 right -
+      link 0.05 failed 800 | inside: failed 0.988 right - others 0.998 | between: failed -0.993 right -
+      link 0.1 failed 797 | inside: failed 0.987 right 0.992 others 0.998 | between: failed -0.991 right 0.663
+      link 0.2 failed 710 | inside: failed 0.983 right 0.994 others 0.998 | between: failed -0.981 right 0.991
+      link 0.3 failed 537 | inside: failed 0.984 right 0.996 others 0.998 | between: failed -0.989 right 0.983
+      link 0.5 failed 443 | inside: failed 0.968 right 0.997 others 0.999 | between: failed -0.967 right 0.936
+      link 1 failed 30 | inside: failed 0.989 right 0.998 others 1.000 | between: failed -0.990 right 0.925
+wrong ring 6.0 4 4 own | affected right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0 | from 0 | others right % 100.0 100.0 100.0 100.0 100.0 100.0 100.0

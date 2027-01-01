@@ -1,0 +1,153 @@
+silent all 1.0 link 0.0 stay % 59.2 inside gap -0.001 not
+silent all 1.0 link 0.05 stay % 79.5 inside gap 0.003 not
+silent all 1.0 link 0.1 stay % 93.5 inside gap 0.003 not
+silent all 1.0 link 0.2 stay % 99.5 inside gap 0.005 SILENT
+silent all 1.0 link 0.3 stay % 100.0 inside gap 0.004 SILENT
+silent all 1.0 link 0.5 stay % 100.0 inside gap 0.002 SILENT
+silent all 1.0 link 1.0 stay % 100.0 inside gap 0.001 SILENT
+silent all 6.0 link 0.0 stay % 60.9 inside gap 0.038 not
+silent all 6.0 link 0.05 stay % 82.4 inside gap 0.034 not
+silent all 6.0 link 0.1 stay % 95.5 inside gap 0.028 SILENT
+silent all 6.0 link 0.2 stay % 99.6 inside gap 0.023 SILENT
+silent all 6.0 link 0.3 stay % 100.0 inside gap 0.018 SILENT
+silent all 6.0 link 0.5 stay % 100.0 inside gap 0.012 SILENT
+silent all 6.0 link 1.0 stay % 100.0 inside gap 0.005 SILENT
+silent ring 6.0 link 0.0 stay % 59.1 inside gap 0.036 not
+silent ring 6.0 link 0.05 stay % 82.1 inside gap 0.032 not
+silent ring 6.0 link 0.1 stay % 95.1 inside gap 0.028 SILENT
+silent ring 6.0 link 0.2 stay % 99.6 inside gap 0.022 SILENT
+silent ring 6.0 link 0.3 stay % 100.0 inside gap 0.018 SILENT
+silent ring 6.0 link 0.5 stay % 100.0 inside gap 0.012 SILENT
+silent ring 6.0 link 1.0 stay % 100.0 inside gap 0.005 SILENT
+('others', '1.0')
+     conditions
+     48
+     hidden inside
+     41
+     visible between
+     41
+     hidden and not visible
+     7
+     (('change', 'all', '1.0', '1', '1', 'others', 0.1), 0.052, -0.76, 0.91)
+     (('change', 'all', '1.0', '1', '1', 'others', 0.3), -0.124, 0.72, 0.93)
+     (('change', 'all', '1.0', '1', '4', 'others', 0.3), -0.187, 0.77, 0.66)
+     (('change', 'all', '1.0', '2', '4', 'others', 0.2), 0.065, -0.68, 0.87)
+     (('change', 'all', '1.0', '2', '4', 'others', 0.5), -0.274, 0.67, 0.94)
+     (('change', 'all', '1.0', '4', '1', 'others', 0.1), 0.063, -0.81, 0.92)
+     (('change', 'all', '1.0', '4', '4', 'others', 0.1), 0.051, -0.8, 0.65)
+     (('change', 'all', '1.0', '4', '4', 'others', 0.2), 0.076, -0.74, 0.87)
+     (('change', 'all', '1.0', '4', '4', 'others', 1.0), -0.123, 0.55, 0.98)
+     (('wrong', 'all', '1.0', '1', '4', 'others', 0.3), -0.012, 0.61, 0.94)
+     (('wrong', 'all', '1.0', '1', '4', 'others', 0.5), -0.051, 0.85, 0.96)
+     (('wrong', 'all', '1.0', '1', '4', 'others', 1.0), -0.059, 0.89, 0.98)
+     (('wrong', 'all', '1.0', '4', '1', 'others', 0.1), 0.054, -0.68, 0.92)
+     (('wrong', 'all', '1.0', '4', '4', 'others', 0.2), 0.073, -0.76, 0.89)
+('others', '6.0')
+     conditions
+     59
+     hidden inside
+     12
+     visible between
+     59
+     hidden and not visible
+     0
+     (('change', 'all', '6.0', '1', '1', 'others', 0.05), 0.063, -0.78, 0.92)
+     (('change', 'all', '6.0', '1', '4', 'others', 0.1), 0.065, -0.83, 0.69)
+     (('change', 'all', '6.0', '2', '1', 'others', 0.0), 0.058, -0.89, 0.92)
+     (('change', 'all', '6.0', '2', '1', 'others', 0.05), 0.079, -0.83, 0.93)
+     (('change', 'all', '6.0', '2', '4', 'others', 0.0), 0.06, -0.88, 0.3)
+     (('change', 'all', '6.0', '2', '4', 'others', 0.05), 0.072, -0.85, 0.52)
+     (('change', 'all', '6.0', '2', '4', 'others', 0.1), 0.088, -0.77, 0.74)
+     (('change', 'all', '6.0', '4', '1', 'others', 0.0), 0.082, -0.91, 0.93)
+     (('change', 'all', '6.0', '4', '1', 'others', 0.05), 0.112, -0.75, 0.94)
+     (('change', 'all', '6.0', '4', '4', 'others', 0.0), 0.084, -0.89, 0.31)
+     (('change', 'all', '6.0', '4', '4', 'others', 0.05), 0.097, -0.87, 0.63)
+     (('change', 'all', '6.0', '4', '4', 'others', 0.1), 0.116, -0.74, 0.89)
+     (('change', 'ring', '6.0', '1', '1', 'others', 0.05), 0.051, -0.86, 0.91)
+     (('change', 'ring', '6.0', '1', '4', 'others', 0.1), 0.059, -0.83, 0.75)
+     (('change', 'ring', '6.0', '1', '4', 'others', 0.2), 0.058, -0.87, 0.83)
+     (('change', 'ring', '6.0', '1', '4', 'others', 0.3), 0.067, -0.82, 0.88)
+     (('change', 'ring', '6.0', '1', '4', 'others', 0.5), 0.073, -0.85, 0.92)
+     (('change', 'ring', '6.0', '2', '1', 'others', 0.0), 0.061, -0.89, 0.91)
+     (('change', 'ring', '6.0', '2', '1', 'others', 0.05), 0.072, -0.81, 0.93)
+     (('change', 'ring', '6.0', '2', '4', 'others', 0.0), 0.061, -0.87, 0.37)
+     (('change', 'ring', '6.0', '2', '4', 'others', 0.05), 0.072, -0.84, 0.63)
+     (('change', 'ring', '6.0', '2', '4', 'others', 0.1), 0.076, -0.86, 0.76)
+     (('change', 'ring', '6.0', '2', '4', 'others', 0.2), 0.082, -0.84, 0.88)
+     (('change', 'ring', '6.0', '2', '4', 'others', 0.3), 0.097, -0.64, 0.92)
+     (('change', 'ring', '6.0', '4', '1', 'others', 0.0), 0.085, -0.9, 0.93)
+     (('change', 'ring', '6.0', '4', '1', 'others', 0.05), 0.11, -0.67, 0.94)
+     (('change', 'ring', '6.0', '4', '4', 'others', 0.0), 0.085, -0.89, 0.36)
+     (('change', 'ring', '6.0', '4', '4', 'others', 0.05), 0.096, -0.82, 0.64)
+     (('change', 'ring', '6.0', '4', '4', 'others', 0.1), 0.102, -0.84, 0.8)
+     (('change', 'ring', '6.0', '4', '4', 'others', 0.2), 0.093, -0.78, 0.9)
+     (('wrong', 'all', '6.0', '1', '1', 'others', 0.05), 0.053, -0.89, 0.92)
+     (('wrong', 'all', '6.0', '1', '4', 'others', 0.1), 0.066, -0.8, 0.7)
+     (('wrong', 'all', '6.0', '4', '1', 'others', 0.0), 0.086, -0.9, 0.93)
+     (('wrong', 'all', '6.0', '4', '1', 'others', 0.05), 0.108, -0.86, 0.94)
+     (('wrong', 'all', '6.0', '4', '4', 'others', 0.0), 0.083, -0.88, 0.33)
+     (('wrong', 'all', '6.0', '4', '4', 'others', 0.05), 0.102, -0.85, 0.64)
+     (('wrong', 'all', '6.0', '4', '4', 'others', 0.1), 0.113, -0.67, 0.88)
+     (('wrong', 'ring', '6.0', '1', '1', 'others', 0.05), 0.051, -0.81, 0.91)
+     (('wrong', 'ring', '6.0', '1', '4', 'others', 0.1), 0.059, -0.83, 0.74)
+     (('wrong', 'ring', '6.0', '1', '4', 'others', 0.2), 0.057, -0.82, 0.85)
+     (('wrong', 'ring', '6.0', '1', '4', 'others', 0.3), 0.067, -0.81, 0.87)
+     (('wrong', 'ring', '6.0', '1', '4', 'others', 0.5), 0.089, -0.81, 0.93)
+     (('wrong', 'ring', '6.0', '4', '1', 'others', 0.0), 0.085, -0.92, 0.93)
+     (('wrong', 'ring', '6.0', '4', '1', 'others', 0.05), 0.105, -0.68, 0.94)
+     (('wrong', 'ring', '6.0', '4', '4', 'others', 0.0), 0.083, -0.91, 0.37)
+     (('wrong', 'ring', '6.0', '4', '4', 'others', 0.05), 0.095, -0.86, 0.7)
+     (('wrong', 'ring', '6.0', '4', '4', 'others', 0.1), 0.108, -0.78, 0.81)
+('none', '1.0')
+     conditions
+     10
+     hidden inside
+     10
+     visible between
+     2
+     hidden and not visible
+     8
+     (('wrong', 'all', '1.0', '0', '1', 'none', 0.0), 0.004, -0.19, 0.22)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 0.0), 0.001, -0.31, -0.17)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 0.05), 0.0, -0.29, -0.08)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 0.1), 0.003, -0.02, 0.05)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 0.2), 0.002, 0.74, 0.78)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 0.3), 0.001, 0.92, 0.93)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 0.5), -0.001, 0.96, 0.95)
+     (('wrong', 'all', '1.0', '0', '4', 'none', 1.0), 0.0, 0.98, 0.98)
+('own', '1.0')
+     conditions
+     1
+     hidden inside
+     0
+     visible between
+     1
+     hidden and not visible
+     0
+     (('wrong', 'all', '1.0', '1', '4', 'own', 0.0), 0.169, -0.24, 0.82)
+('none', '6.0')
+     conditions
+     20
+     hidden inside
+     20
+     visible between
+     3
+     hidden and not visible
+     17
+     (('wrong', 'all', '6.0', '0', '1', 'none', 0.0), 0.001, -0.2, 0.18)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 0.0), -0.001, -0.32, -0.21)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 0.05), 0.003, -0.27, -0.03)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 0.1), 0.01, -0.02, 0.17)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 0.2), 0.004, 0.73, 0.77)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 0.3), -0.001, 0.94, 0.94)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 0.5), -0.0, 0.96, 0.95)
+     (('wrong', 'all', '6.0', '0', '4', 'none', 1.0), -0.0, 0.98, 0.98)
+     (('wrong', 'ring', '6.0', '0', '1', 'none', 0.0), -0.003, -0.15, 0.32)
+     (('wrong', 'ring', '6.0', '0', '1', 'none', 0.05), 0.005, 0.05, 0.54)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 0.0), 0.001, -0.34, -0.15)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 0.05), 0.0, -0.03, 0.08)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 0.1), 0.002, 0.07, 0.37)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 0.2), 0.001, 0.3, 0.45)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 0.3), 0.002, 0.34, 0.49)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 0.5), 0.007, 0.27, 0.49)
+     (('wrong', 'ring', '6.0', '0', '4', 'none', 1.0), 0.005, 0.38, 0.61)
