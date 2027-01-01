@@ -29,14 +29,15 @@ def lib():
     return LIB
 
 
-def simulate(n, a, b, w, pinned, B, T, burn, record, seed):
+def simulate(n, a, b, w, pinned, B, T, burn, record, seed, init=None):
     a, b = np.ascontiguousarray(a, np.int32), np.ascontiguousarray(b, np.int32)
     w, pin = np.ascontiguousarray(w, float), np.zeros(n, np.uint8)
     pin[list(pinned)] = 1
     mean, link = np.zeros(n), np.zeros(len(a))
+    init = None if init is None else np.ascontiguousarray(init, np.int32)
     p = lambda x: x.ctypes.data_as(ctypes.c_void_p)
     lib().run(n, len(a), p(a), p(b), p(w), p(pin), ctypes.c_double(B), ctypes.c_double(T),
-              burn, record, ctypes.c_uint64(seed), p(mean), p(link))
+              burn, record, ctypes.c_uint64(seed), None if init is None else p(init), p(mean), p(link))
     return mean, link
 
 
